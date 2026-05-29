@@ -1,0 +1,268 @@
+.profile-page {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.profile-page__back-bar {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 0;
+}
+
+.profile-page__layout {
+  display: grid;
+  grid-template-columns: 1fr 330px;
+  gap: 24px;
+  align-items: flex-start;
+  padding: 32px 0 64px;
+}
+
+/* ─── Карточка мастера ─── */
+.profile-card {
+  background: var(--surface);
+  border-radius: var(--r-lg);
+  border: 1.5px solid var(--border);
+  padding: 28px;
+  margin-bottom: 20px;
+}
+
+.profile-card__header {
+  display: flex;
+  gap: 22px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.profile-card__avatar-wrap { position: relative; flex-shrink: 0; }
+
+.profile-card__avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #EEF0F4;
+  display: block;
+}
+
+.profile-card__online-dot {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+}
+
+.profile-card__info { flex: 1; }
+
+.profile-card__name {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.profile-card__rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.profile-card__review-count {
+  color: var(--text-mute);
+  font-size: 13px;
+}
+
+.profile-card__meta {
+  display: flex;
+  gap: 18px;
+  font-size: 13px;
+  color: var(--text-soft);
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.profile-card__skills {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+/* ─── Табы ─── */
+.profile-tabs {
+  background: var(--surface);
+  border-radius: var(--r-lg);
+  border: 1.5px solid var(--border);
+  overflow: hidden;
+}
+
+.profile-tabs__bar {
+  display: flex;
+  border-bottom: 2px solid var(--border);
+  padding: 0 24px;
+}
+
+.profile-tabs__tab {
+  padding: 13px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-soft);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  transition: color .15s, border-color .15s;
+}
+.profile-tabs__tab:hover { color: var(--text); }
+.profile-tabs__tab--active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.profile-tabs__content { padding: 26px; }
+
+.profile-tabs__section-title { font-weight: 700; margin-bottom: 12px; }
+
+.profile-tabs__description {
+  font-size: 14px;
+  color: var(--text-soft);
+  line-height: 1.7;
+}
+
+/* ─── Строка услуги ─── */
+.service-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 13px 16px;
+  background: var(--bg);
+  border-radius: var(--r-sm);
+  margin-bottom: 8px;
+}
+.service-row__name  { font-size: 14px; font-weight: 600; }
+.service-row__price { font-size: 15px; font-weight: 800; color: var(--accent); }
+
+/* ─── Рейтинг summary ─── */
+.rating-summary {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.rating-summary__left { text-align: center; flex-shrink: 0; }
+
+.rating-summary__big {
+  font-family: var(--font-display);
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.rating-summary__count {
+  font-size: 12px;
+  color: var(--text-mute);
+  margin-top: 5px;
+}
+
+.rating-summary__bars {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.rating-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.rating-bar-row__star-num  { font-size: 12px; color: var(--text-soft); min-width: 14px; }
+.rating-bar-row__star-icon { font-size: 12px; color: var(--amber); }
+.rating-bar-row__track {
+  flex: 1; height: 6px;
+  background: #EEF0F4;
+  border-radius: 99px;
+  overflow: hidden;
+}
+.rating-bar-row__fill {
+  height: 100%;
+  background: var(--amber);
+  border-radius: 99px;
+  transition: width .5s ease;
+}
+.rating-bar-row__count { font-size: 12px; color: var(--text-mute); min-width: 22px; text-align: right; }
+
+/* ─── Отзыв ─── */
+.review-item {
+  display: flex;
+  gap: 13px;
+  margin-bottom: 22px;
+}
+.review-item__avatar {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.review-item__body { flex: 1; }
+.review-item__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+.review-item__author { font-size: 14px; font-weight: 700; }
+.review-item__date   { font-size: 12px; color: var(--text-mute); }
+.review-item__text   { font-size: 14px; color: var(--text-soft); line-height: 1.6; margin-top: 6px; }
+
+/* ─── Панель заказа ─── */
+.order-panel {
+  background: var(--surface);
+  border-radius: var(--r-lg);
+  border: 1.5px solid var(--border);
+  padding: 26px;
+  position: sticky;
+  top: 88px;
+}
+
+.order-panel__price {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.order-panel__price-value {
+  font-family: var(--font-display);
+  font-size: 34px;
+  font-weight: 800;
+  color: var(--accent);
+}
+.order-panel__price-unit {
+  font-size: 13px;
+  color: var(--text-mute);
+}
+
+.order-panel__features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.order-panel__features li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--text-soft);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 860px) {
+  .profile-page__layout {
+    grid-template-columns: 1fr;
+  }
+  .order-panel {
+    position: static;
+  }
+}
